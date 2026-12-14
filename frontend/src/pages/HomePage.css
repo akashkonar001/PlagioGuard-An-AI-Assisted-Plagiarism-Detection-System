@@ -1,0 +1,121 @@
+.home {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.intro {
+  margin-bottom: 1.5rem;
+}
+
+.intro h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--clr-primary);
+  margin-bottom: 0.25rem;
+}
+
+.intro p {
+  font-size: 0.95rem;
+  color: var(--clr-muted);
+  max-width: 640px;
+  line-height: 1.6;
+}
+
+.type-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.type-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 196px;
+  padding: 1.25rem 1.2rem 1rem;
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+
+.type-card:hover {
+  border-color: #99f6e4;
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.type-card:focus-visible {
+  outline: 2px solid var(--clr-accent);
+  outline-offset: 2px;
+}
+
+.type-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  margin-bottom: 0.9rem;
+}
+
+.type-icon--navy {
+  background: #e8eef6;
+  color: var(--clr-primary);
+}
+
+.type-icon--teal {
+  background: #e6f7f5;
+  color: var(--clr-accent-dk);
+}
+
+.type-card h2 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--clr-text);
+  line-height: 1.35;
+  margin-bottom: 0.35rem;
+  padding-right: 0.5rem;
+}
+
+.type-card p {
+  font-size: 0.88rem;
+  color: var(--clr-muted);
+  line-height: 1.45;
+  max-width: 26ch;
+}
+
+.type-arrow {
+  margin-top: auto;
+  align-self: flex-end;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 1px solid var(--clr-border);
+  color: var(--clr-primary);
+  background: var(--clr-surface);
+}
+
+.type-card:hover .type-arrow {
+  background: var(--clr-primary);
+  border-color: var(--clr-primary);
+  color: white;
+}
+
+@media (max-width: 860px) {
+  .type-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .home { padding: 1.25rem 1rem 2rem; }
+  .type-grid { grid-template-columns: 1fr; }
+}

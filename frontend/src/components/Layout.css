@@ -1,0 +1,41 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+  align-items: stretch;
+  min-height: 0;
+}
+
+.app-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 1rem;
+  color: var(--clr-muted);
+  font-size: 0.8rem;
+  border-top: 1px solid var(--clr-border);
+  background: var(--clr-surface);
+}
+
+.sidebar-backdrop {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 52px 0 0 0;
+    border: none;
+    background: rgba(15, 23, 42, 0.35);
+    z-index: 20;
+  }
+}
